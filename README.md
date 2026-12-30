@@ -1,5 +1,5 @@
 # 💫 About Me:
-I am an avid Computer Science student with a strong interest in cybersecurity and technology
+I am an avid Computer Science student with a strong interest in cybersecurity and Internet of Things(IoT)
 
 
 ## 🌐 Socials:
